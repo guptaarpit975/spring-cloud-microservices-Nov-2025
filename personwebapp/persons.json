@@ -1,0 +1,66 @@
+{
+  "1" : {
+    "personId" : 1,
+    "firstName" : "Steven",
+    "lastName" : "Spielberg",
+    "dateOfBirth" : "19-July-1984",
+    "gender" : "female",
+    "adressIds" : null
+  },
+  "3" : {
+    "personId" : 3,
+    "firstName" : "Hasken",
+    "lastName" : "Boon",
+    "dateOfBirth" : "19-Aug-1988",
+    "gender" : "female",
+    "adressIds" : null
+  },
+  "4" : {
+    "personId" : 4,
+    "firstName" : "Amala",
+    "lastName" : "Paul",
+    "dateOfBirth" : "17-May-1978",
+    "gender" : "female",
+    "adressIds" : null
+  },
+  "5" : {
+    "personId" : 5,
+    "firstName" : "Fiza",
+    "lastName" : "Khan",
+    "dateOfBirth" : "17-Sep-1978",
+    "gender" : "female",
+    "adressIds" : null
+  },
+  "6" : {
+    "personId" : 6,
+    "firstName" : "Nabanita",
+    "lastName" : "Doyal",
+    "dateOfBirth" : "17-Sep-1998",
+    "gender" : "female",
+    "adressIds" : null
+  },
+  "7" : {
+    "personId" : 7,
+    "firstName" : "Payal",
+    "lastName" : "Purohit",
+    "dateOfBirth" : "16-Aug-1992",
+    "gender" : "female",
+    "adressIds" : [ 10, 11 ]
+  },
+  "8" : {
+    "personId" : 8,
+    "firstName" : "Kanika",
+    "lastName" : "Vashisht",
+    "dateOfBirth" : "15-Aug-1999",
+    "gender" : "female",
+    "adressIds" : [ 3 ]
+  },
+  "9" : {
+    "personId" : 9,
+    "firstName" : "Sunil",
+    "lastName" : "Gavaskar",
+    "dateOfBirth" : "19-Aug-1962",
+    "gender" : "male",
+    "adressIds" : [ 4 ]
+  }
+}

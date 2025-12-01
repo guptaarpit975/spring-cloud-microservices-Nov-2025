@@ -1,0 +1,47 @@
+server:
+  port: 8081   # Each client should run on a different port
+
+spring:
+  application:
+    name: person-service   # This is the service ID registered in Eureka
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          jwk-set-uri: http://localhost:9000/oauth2/jwks
+
+eureka:
+  client:
+    registerWithEureka: true
+    fetchRegistry: true
+    registryFetchIntervalSeconds: 2   # Default = 30
+    service-url:
+      defaultZone: http://localhost:8761/eureka/   # Eureka server URL
+  instance:
+    leaseRenewalIntervalInSeconds: 4  # Default = 30
+
+feign:
+  resilience4j:
+    enabled: true
+
+resilience4j:
+  circuitbreaker:
+    instances:
+      address-service:
+        recordExceptions:
+          - feign.FeignException
+          - feign.FeignException$ServiceUnavailable
+          - java.net.ConnectException
+        registerHealthIndicator: true
+        slidingWindowSize: 6
+        failureRateThreshold: 50
+        waitDurationInOpenState: 10s
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,circuitbreakers
+  endpoint:
+    circuitbreakers:
+      enabled: true

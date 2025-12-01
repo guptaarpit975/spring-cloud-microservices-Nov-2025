@@ -1,0 +1,38 @@
+{
+  "1" : {
+    "addressId" : 1,
+    "addLine1" : "1749 , Wilmox Street",
+    "addLine2" : "Connecticut",
+    "city" : "NY",
+    "state" : "New York",
+    "country" : "United States",
+    "pincode" : "53102"
+  },
+  "2" : {
+    "addressId" : 2,
+    "addLine1" : "12 , Lane Street",
+    "addLine2" : "Riverside Yale",
+    "city" : "Chicago",
+    "state" : "Illinois",
+    "country" : "United States",
+    "pincode" : "66455"
+  },
+  "3" : {
+    "addressId" : 3,
+    "addLine1" : "11 , Bandra West",
+    "addLine2" : "",
+    "city" : "Mumbai",
+    "state" : "Maharashtra",
+    "country" : "India",
+    "pincode" : "310224"
+  },
+  "4" : {
+    "addressId" : 4,
+    "addLine1" : "13 , Dombivli",
+    "addLine2" : "",
+    "city" : "Mumbai",
+    "state" : "Maharashtra",
+    "country" : "India",
+    "pincode" : "322224"
+  }
+}
